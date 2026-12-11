@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Video Stability Helper",
+  "version": "2.0",
+  "permissions": ["debugger"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.zhihuishu.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
